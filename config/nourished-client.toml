@@ -1,0 +1,56 @@
+[gui]
+	#Allowed Values: BOTTOM_LEFT, TOP_LEFT, TOP_RIGHT, BOTTOM_RIGHT
+	hudAnchor = "BOTTOM_LEFT"
+	# Default: 0
+	# Range: -2000 ~ 2000
+	hudOffsetX = 764
+	# Default: 0
+	# Range: -2000 ~ 2000
+	hudOffsetY = 19
+	# Default: 60
+	# Range: 40 ~ 120
+	hudBarWidth = 60
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	hudScale = 1.0319790903462518
+	# Default: 52
+	# Range: 30 ~ 100
+	hudReservedBottom = 52
+	hudDraggable = true
+	dietBarDragEnabled = true
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	hudHideAboveThreshold = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	hudShowAboveThreshold = 1.0
+	hudShowZeroBars = false
+	hudRevealOnNutrientGain = true
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	hudBackgroundOpacity = 0.8
+	hudVerticalLayout = false
+	dietBarOrder = []
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	dietScale = 1.0
+	# Default: 0
+	# Range: -2000 ~ 2000
+	dietOffsetX = 0
+	# Default: 0
+	# Range: -2000 ~ 2000
+	dietOffsetY = 0
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	recentMealsBoxScale = 1.0
+	# Default: 1.0
+	# Range: 0.5 ~ 1.5
+	eatMoreBoxScale = 1.0
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	dietBackgroundOpacity = 0.8
+	showRecentMeals = true
+	showEatMoreOf = true
+	showActiveEffects = true
+	showCaloriesBox = true
+	showBalanceBox = true

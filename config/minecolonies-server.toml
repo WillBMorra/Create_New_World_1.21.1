@@ -1,0 +1,182 @@
+#Усі налаштування основного ігрового процесу
+[gameplay]
+	#Кількість початкових жителів. [Default: 4, min: 1, max: 10]
+	# Default: 4
+	# Range: 1 ~ 10
+	initialcitizenamount = 4
+	#Чи можуть гравці розміщувати нескінченну кількість таборів/кораблів постачання? [Default: false]
+	allowinfinitesupplychests = false
+	#Чи дозволено гравцям залишати своє поселення, щоб легко створити нове? Примітка: це баги! [Default: false]
+	allowinfinitecolonies = false
+	#Дозволити поселення в інших вимірах? [Default: true]
+	allowotherdimcolonies = true
+	#Макс. жителів в одному поселенні. [Default: 250, min: 25, max: 500]
+	# Default: 250
+	# Range: 25 ~ 500
+	maxcitizenpercolony = 250
+	#Чи повинні бути ввімкнені функції розробника (можуть виникнути помилки)? [Default: false]
+	enableindevelopmentfeatures = false
+	#Чи повинні імена жителів показуватись? [Default: true]
+	alwaysrendernametag = true
+	#Чи повинні робітники працювати під час дощу? [Default: false]
+	workersalwaysworkinrain = false
+	#Шанс знаходження шахтарем руди при копанні кругляку чи каміння (за замовчуванням, може бути розширено за допомогою дата паків для інших матеріалів). У відсотках. (Щоб змінити руди, які може знайти шахтар, дивіться «список щасливих руд».) [Default: 1, min: 0, max: 100]
+	# Default: 1
+	# Range: 0 ~ 100
+	luckyblockchance = 1
+	#Мінімальний рівень ратуші, необхідний щоб дозволити телепортацію до союзних поселень. [Default: 3, min: 0, max: 5]
+	# Default: 3
+	# Range: 0 ~ 5
+	minthleveltoteleport = 3
+	#Модифікатор споживання їжі. [Default: 1.0, min: 0.1, max: 100.0]
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	foodmodifier = 1.0
+	#Наскільки часті захворювання. 1 = дуже часто, 100 = нереально рідко. [Default: 5, min: 1, max: 100]
+	# Default: 5
+	# Range: 1 ~ 100
+	diseasemodifier = 5
+	#Якщо частина поселення завантажена власником/офіцером, чи необхідно тримати його завантаженим? (Установлюйте кількість завантажених чанків за допомогою опції «Обмеження завантаження чанків поселення».) [Default: true]
+	forceloadcolony = true
+	#Вкажіть, як довго чанки залишаються завантаженими після того, як гравець їх залишає. Не зберігається при перезапуску. За замовчуванням: 10 хвилин [Default: 20, min: 1, max: 1440]
+	# Default: 20
+	# Range: 1 ~ 1440
+	loadtime = 20
+	#Цей параметр контролює, скільки чанків завантажено за допомогою опції "Завантаження чанків поселення". Чим вище це значення, тим менше чанків буде завантажено. (Внутрішній чанк буде завантажений перший.) 1 = Завантажити всі зайняті чанки. [Default: 3, min: 1, max: 15]
+	# Default: 3
+	# Range: 1 ~ 15
+	colonyloadstrictness = 3
+	#Макс. кількість колод в одному дереві, яку лісоруб перевіряє під час пошуку дерева. [Default: 400, min: 1, max: 1000]
+	# Default: 400
+	# Range: 1 ~ 1000
+	maxtreesize = 400
+	#Вимикає обмеження на розміщення табору запасів, призначені для небесних світів тощо [Default: false]
+	nosupplyplacementrestrictions = false
+	#Рейдери з'являтимуться в небі, якщо ця функція увімкнена [Default: false]
+	skyraiders = false
+
+#Усі налаштування, які відносяться до системи досліджень
+[research]
+	#Дозволяє автоматично і (майже) миттєво виконувати дослідження для гравців в режимі творчості. Якщо false, гравці в режимі творчості мають можливість починати дослідження, але матимуть нормальну швидкість виконання. [Default: true]
+	researchcreativecompletion = true
+	#Суттєво збільшує кількість інформації яка відноситься до пакетів даних досліджень які ведуться на протязі завантаження світу. [Default: false]
+	researchdebuglog = false
+	#Список речей, які гравці мають сплатити при скасуванні вже дослідженої технології.
+	researchresetcost = ["minecolonies:ancienttome:1"]
+
+#Усі налаштування команд MineColonies
+[commands]
+	#Дозволити гравцям використовувати команду /mc rtp? [Default: false]
+	canplayerusertpcommand = false
+	#Дозволити гравцям використовувати команду /mc colony teleport? [Default: false]
+	canplayerusecolonytpcommand = false
+	#Чи можуть гравці телепортуватися до союзних поселень? [Default: true]
+	canplayeruseallytownhallteleport = true
+	#Дозволити гравцям використовувати команду /mc home? Примітка: Тільки власники поселень можуть використовувати цю команду. [Default: false]
+	canplayerusehometpcommand = false
+	#Дозволити гравцям використовувати команду /mc colony info? [Default: true]
+	canplayeruseshowcolonyinfocommand = true
+	#Дозволити гравцям використовувати команду /mc citizens kill? [Default: false]
+	canplayerusekillcitizenscommand = false
+	#Дозволити гравцям використовувати команду /mc citizens modify? [Default: false]
+	canplayerusemodifycitizenscommand = false
+	#Дозволити гравцям використовувати команду /mc colony addOfficer? [Default: true]
+	canplayeruseaddofficercommand = true
+	#Дозволити гравцям використовувати команду /mc colony delete? [Default: false]
+	canplayerusedeletecolonycommand = false
+	#Чи слід дозволити гравцям використовувати команду /mc colony requestsystem-reset? [Default: false]
+	canplayeruseresetcommand = false
+
+#Усі налаштування, які відносяться вимог поселення
+[claims]
+	#minecolonies.config.maxColonySize.comment [Default: 20, min: 1, max: 250]
+	# Default: 20
+	# Range: 1 ~ 250
+	maxColonySize = 20
+	#minecolonies.config.minColonyDistance.comment [Default: 8, min: 1, max: 200]
+	# Default: 8
+	# Range: 1 ~ 200
+	minColonyDistance = 8
+	#minecolonies.config.initialColonySize.comment [Default: 4, min: 1, max: 15]
+	# Default: 4
+	# Range: 1 ~ 15
+	initialColonySize = 4
+	#Макс. відстань (в блоках) від спавну світу до поселення. [Default: 30000, min: 1000, max: 2147483647]
+	# Default: 30000
+	# Range: > 1000
+	maxdistancefromworldspawn = 30000
+	#Мін. відстань (в блоках) від спавну світу до поселення. [Default: 0, min: 0, max: 1000]
+	# Default: 0
+	# Range: 0 ~ 1000
+	mindistancefromworldspawn = 0
+
+#Усі налаштування бойових елементів MineColonies
+[combat]
+	#minecolonies.config.dobarbariansspawn.comment [Default: true]
+	dobarbariansspawn = true
+	#minecolonies.config.barbarianhordedifficulty.comment [Default: 5, min: 0, max: 10]
+	# Default: 5
+	# Range: 0 ~ 10
+	barbarianhordedifficulty = 5
+	#minecolonies.config.maxBarbarianSize.comment [Default: 80, min: 6, max: 400]
+	# Default: 80
+	# Range: 6 ~ 400
+	maxBarbarianSize = 80
+	#minecolonies.config.dobarbariansbreakthroughwalls.comment [Default: true]
+	dobarbariansbreakthroughwalls = true
+	#Середня кількість ночей між рейдами. [Default: 14, min: 1, max: 50]
+	# Default: 14
+	# Range: 1 ~ 50
+	averagenumberofnightsbetweenraids = 14
+	#Мінімальна кількість ночей між рейдами. [Default: 10, min: 1, max: 30]
+	# Default: 10
+	# Range: 1 ~ 30
+	minimumnumberofnightsbetweenraids = 10
+	#Дозволити мобам атакувати жителів? [Default: true]
+	mobattackcitizens = true
+	#minecolonies.config.shouldraiderbreakdoors.comment [Default: true]
+	shouldraiderbreakdoors = true
+	#Множник атаки вартових. [Default: 1.0, min: 0.1, max: 15.0]
+	# Default: 1.0
+	# Range: 0.1 ~ 15.0
+	guardDamageMultiplier = 1.0
+	#Множник здоров'я для всіх Вартових. [Default: 1.0, min: 0.1, max: 5.0]
+	# Default: 1.0
+	# Range: 0.1 ~ 5.0
+	guardhealthmult = 1.0
+	#Увімкнути режим PVP в MineColonies (поселення можуть бути знищені та в облутані за певних умов). [Default: false]
+	pvp_mode = false
+
+#Усі налаштування дозволів
+[permissions]
+	#Чи слід увімкнути захист поселення? [Default: true]
+	enablecolonyprotection = true
+	#Незалежно від охорони поселення, чи слід вимикати вибухи всередині поселень? "Немає шкоди" повністю запобігає вибухам. "Щкода лише гравцям", дозволяє вибухами завдавати шкоди гравцям і ворожим мобам, але не блокувати чи нейтральних чи дружніх мобів. "Шкода мобам" дозволяє завдати шкоди всім сутностям. "Шкода всім" дозволяє вибухами пошкоджувати сутності та блоки. [Default: DAMAGE_ENTITIES, values: DAMAGE_NOTHING, DAMAGE_PLAYERS, DAMAGE_ENTITIES, DAMAGE_EVERYTHING]
+	#Allowed Values: DAMAGE_NOTHING, DAMAGE_PLAYERS, DAMAGE_ENTITIES, DAMAGE_EVERYTHING
+	turnoffexplosionsincolonies = "DAMAGE_ENTITIES"
+	#Вимикає дозволи колонії, якщо гравець має певний рівень дозволу. [Default: 2, min: 0, max: 4]
+	# Default: 2
+	# Range: 0 ~ 4
+	permissioneventbypassminpermlevel = 2
+
+#Усі налаштування сумісності з модами
+[compatibility]
+	#Під час завантаження рецептів генерує файли аудиту CSV, щоб допомогти налагодити пакети даних або додаткові модифікації. [Default: false]
+	auditcraftingtags = false
+	#Увімкнути дебаг інвентарю. [Default: false]
+	debuginventories = false
+	#Увімкніть це, якщо ви використовуєте цей світ для будівництва по кресленнях та сканування. [Default: false]
+	blueprintbuildmode = false
+	#Збільшує ліміт кількості вузлів при пошуку шляху у вказаному співвідношенні, що дозволяє мешканцям обстежувати більшу територію за рахунок зниження продуктивності для більш точного пошуку шляху. [Default: 1.0, min: 1.0, max: 4.0]
+	# Default: 1.0
+	# Range: 1.0 ~ 4.0
+	pathNodeLimitMultiplier = 1.0
+	#Мінімальна кількість послідовних рейок для використання громадянами. [Default: 8, min: 5, max: 100]
+	# Default: 8
+	# Range: 5 ~ 100
+	minimumrailstopath = 8
+
+#minecolonies.config.requestSystem.comment
+[requestSystem]
+	#Чи повинна система запитів творчо вирішувати (якщо можливо), коли від гравця вимагається розв’язати запит? Це інструмент налагодження, і вирішення запиту може зайняти дуже багато часу. [Default: false]
+	creativeresolve = false
