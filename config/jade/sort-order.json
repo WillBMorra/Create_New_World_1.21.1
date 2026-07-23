@@ -1,4 +1,8 @@
 {
+  "adorablehamsterpets:hamster_bed_info": null,
+  "adorablehamsterpets:hamster_debug_info": null,
+  "adorablehamsterpets:hamster_genetics": null,
+  "adorablehamsterpets:wild_bush_tooltips": null,
   "balm:jade": null,
   "cookingforblockheads:fridge": null,
   "cookingforblockheads:milk_jar": null,
@@ -7,6 +11,7 @@
   "cookingforblockheads:sink": null,
   "cookingforblockheads:toaster": null,
   "corpse:corpse": null,
+  "enhancedcats:cat_stats": null,
   "framedblocks:framed_block_generic": null,
   "framedblocks:framed_item_frame": null,
   "immersiveengineering:multiblock_icon": null,

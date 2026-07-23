@@ -56,6 +56,9 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "enhancedcats": {
+    "cat_stats": true
+  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -79,6 +82,12 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
+  },
+  "adorablehamsterpets": {
+    "hamster_debug_info": true,
+    "hamster_bed_info": true,
+    "wild_bush_tooltips": true,
+    "hamster_genetics": true
   },
   "corpse": {
     "corpse": true

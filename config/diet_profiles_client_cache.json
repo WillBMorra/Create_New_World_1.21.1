@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "mod_list_hash": "-1233990267",
-  "calculated_at": 1784815352862,
+  "mod_list_hash": "1650000514",
+  "calculated_at": 1784828066458,
   "profiles": {
     "ends_delight:fried_dragon_egg": {
       "grain": 7.2000003,
@@ -655,9 +655,20 @@
       "sugar": 4.4,
       "water": 1.0
     },
+    "dndesires:glowberry_milkshake": {
+      "water": 1.6
+    },
     "vinery:red_grape": {
       "fruit": 1.568,
       "sugar": 4.0800004
+    },
+    "adorablehamsterpets:hamster_food_mix": {
+      "grain": 1.2,
+      "protein": 0.8,
+      "vegetable": 0.8,
+      "fruit": 0.4,
+      "sugar": 0.4,
+      "water": 1.0
     },
     "ends_delight:shulker_meat": {
       "protein": 2.88
@@ -686,6 +697,14 @@
     "vinery:chorus_wine": {
       "sugar": 2.4,
       "water": 2.08
+    },
+    "adorablehamsterpets:cheese": {
+      "grain": 2.4,
+      "protein": 1.6,
+      "vegetable": 1.6,
+      "fruit": 0.8,
+      "sugar": 0.8,
+      "water": 1.0
     },
     "expandeddelight:glow_berry_jelly": {
       "fruit": 4.896001,
@@ -976,6 +995,14 @@
       "sugar": 6.4,
       "water": 1.0
     },
+    "nirvana:weed_brownie": {
+      "grain": 0.6,
+      "protein": 0.4,
+      "vegetable": 0.4,
+      "fruit": 0.2,
+      "sugar": 4.8,
+      "water": 1.0
+    },
     "farmersdelight:glow_berry_custard": {
       "fruit": 12.376,
       "sugar": 2.3100002
@@ -1077,6 +1104,9 @@
       "sugar": 1.44,
       "water": 1.3
     },
+    "dndesires:vanilla_milkshake": {
+      "water": 1.6
+    },
     "minecraft:cookie": {
       "grain": 2.3
     },
@@ -1160,6 +1190,9 @@
     },
     "expandeddelight:asparagus_frittata": {
       "vegetable": 21.449999
+    },
+    "dndesires:pumpkin_milkshake": {
+      "vegetable": 18.0
     },
     "culturaldelights:popcorn": {
       "grain": 0.36,
@@ -1857,6 +1890,12 @@
     "ends_delight:ender_noodle": {
       "grain": 3.8400002
     },
+    "dndesires:chocolate_milkshake": {
+      "water": 1.6
+    },
+    "adorablehamsterpets:cucumber": {
+      "vegetable": 3.0
+    },
     "culturaldelights:chicken_roll": {
       "protein": 11.52
     },
@@ -1902,6 +1941,14 @@
       "vegetable": 1.0,
       "fruit": 0.5,
       "sugar": 0.5,
+      "water": 1.0
+    },
+    "adorablehamsterpets:steamed_green_beans": {
+      "grain": 0.90000004,
+      "protein": 0.6,
+      "vegetable": 0.6,
+      "fruit": 0.3,
+      "sugar": 0.3,
       "water": 1.0
     },
     "farmersdelight:cabbage_leaf": {
@@ -1971,6 +2018,9 @@
     "cocktailsdelight:black_cuban": {
       "sugar": 4.4,
       "water": 1.0
+    },
+    "adorablehamsterpets:sliced_cucumber": {
+      "vegetable": 1.5
     },
     "culturaldelights:smoked_tomato": {
       "vegetable": 7.7999997
@@ -2116,6 +2166,14 @@
     },
     "culturaldelights:creamed_corn": {
       "grain": 2.88
+    },
+    "adorablehamsterpets:green_beans": {
+      "grain": 0.6,
+      "protein": 0.4,
+      "vegetable": 0.4,
+      "fruit": 0.2,
+      "sugar": 6.4,
+      "water": 1.0
     },
     "expandeddelight:goat_cheese_slice": {
       "protein": 1.44
@@ -2486,6 +2544,10 @@
       "fruit": 1.44,
       "sugar": 1.32,
       "water": 1.0
+    },
+    "dndesires:strawberry_milkshake": {
+      "fruit": 27.840002,
+      "sugar": 3.6000001
     },
     "ends_delight:enderman_gristle": {
       "grain": 0.72,

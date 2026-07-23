@@ -1,6 +1,46 @@
 {
   "_README": "Per-block hull strength. Edit maxWaterDepth (int) and implosionChance (0..1). Keys starting with _ are ignored.",
   "_version": 2,
+  "adorablehamsterpets:acorn_crate": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:cucumber_crate": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:cucumber_crop": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:green_beans_crate": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:green_beans_crop": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:hamster_bed": {
+    "maxWaterDepth": 5,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:hamster_food_mix_crate": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:sunflower_block": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:wild_cucumber_bush": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "adorablehamsterpets:wild_green_bean_bush": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
   "aeronautics:adjustable_burner": {
     "maxWaterDepth": 50,
     "implosionChance": 0.7
@@ -11985,6 +12025,14 @@
     "maxWaterDepth": 67,
     "implosionChance": 0.6
   },
+  "createimmersivetacz:gunpowder_fluid": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "createimmersivetacz:nitropowder_fluid": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
   "createpropulsion:cable": {
     "maxWaterDepth": 55,
     "implosionChance": 0.67
@@ -13180,6 +13228,22 @@
   "diagonalwalls:createdeco/verdant_brick_wall": {
     "maxWaterDepth": 61,
     "implosionChance": 0.6333333
+  },
+  "diagonalwalls:dndesires/cut_breccia_brick_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "diagonalwalls:dndesires/cut_breccia_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "diagonalwalls:dndesires/polished_cut_breccia_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "diagonalwalls:dndesires/small_breccia_brick_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
   },
   "diagonalwalls:immersiveengineering/wall_clinker_brick": {
     "maxWaterDepth": 67,
@@ -14528,6 +14592,346 @@
   "diagonalwindows:tfmg/steel_bars": {
     "maxWaterDepth": 89,
     "implosionChance": 0.46666667
+  },
+  "dndesires:asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:black_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:black_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:blasting_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:blue_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:blue_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:breccia": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:breccia_pillar": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:brown_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:brown_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:chocolate_milkshake": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:cog_crank": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.82
+  },
+  "dndesires:creative_gear_motor": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.67
+  },
+  "dndesires:cut_breccia": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cut_breccia_brick_slab": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cut_breccia_brick_stairs": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cut_breccia_brick_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cut_breccia_bricks": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cut_breccia_slab": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cut_breccia_stairs": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cut_breccia_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cyan_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:cyan_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:dragon_breathing_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:fluid_gauge": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.6
+  },
+  "dndesires:fluid_hatch": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.6
+  },
+  "dndesires:freezing_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:glowberry_milkshake": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:gold_mixer": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.67
+  },
+  "dndesires:gray_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:gray_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:green_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:green_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:haunting_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:hydraulic_press": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.6
+  },
+  "dndesires:industrial_casing": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.7
+  },
+  "dndesires:industrial_fan": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.7
+  },
+  "dndesires:inverse_gearshift": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.67
+  },
+  "dndesires:large_cog_crank": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.85
+  },
+  "dndesires:layered_breccia": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:light_blue_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:light_blue_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:light_gray_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:light_gray_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:lime_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:lime_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:magenta_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:magenta_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:multimeter": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.85
+  },
+  "dndesires:omni_gearbox": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.67
+  },
+  "dndesires:omni_speed_controller": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.67
+  },
+  "dndesires:orange_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:orange_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:overburden_casing": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.7
+  },
+  "dndesires:pink_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:pink_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:polished_cut_breccia": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:polished_cut_breccia_slab": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:polished_cut_breccia_stairs": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:polished_cut_breccia_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:powered_flywheel": {
+    "maxWaterDepth": 120,
+    "implosionChance": 0.28
+  },
+  "dndesires:pumpkin_milkshake": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:purple_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:purple_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:red_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:red_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:roll_table": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:sanding_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:seething_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:small_breccia_brick_slab": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:small_breccia_brick_stairs": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:small_breccia_brick_wall": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:small_breccia_bricks": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:smart_hopper": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.6
+  },
+  "dndesires:smoking_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:splashing_sail": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.8
+  },
+  "dndesires:spud_sentry": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.6
+  },
+  "dndesires:stirling_engine": {
+    "maxWaterDepth": 120,
+    "implosionChance": 0.28
+  },
+  "dndesires:strawberry_milkshake": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:vanilla_milkshake": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:white_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:white_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
+  },
+  "dndesires:yellow_asphalt": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.71666664
+  },
+  "dndesires:yellow_bore_block": {
+    "maxWaterDepth": 300,
+    "implosionChance": 0.05
   },
   "doapi:standard": {
     "maxWaterDepth": 10,
@@ -29665,6 +30069,178 @@
     "maxWaterDepth": 18,
     "implosionChance": 0.85
   },
+  "nirvana:black_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:black_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:bliss_bloom": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "nirvana:blue_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:blue_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:brown_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:brown_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:cyan_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:cyan_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:gray_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:gray_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:green_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:green_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:hemp": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "nirvana:hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:hemp_crate": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.85
+  },
+  "nirvana:light_blue_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:light_blue_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:light_gray_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:light_gray_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:lime_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:lime_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:magenta_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:magenta_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:orange_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:orange_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:pink_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:pink_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:potted_wild_hemp": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "nirvana:purple_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:purple_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:red_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:red_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:reefer_head": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.85
+  },
+  "nirvana:reefer_wall_head": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.85
+  },
+  "nirvana:thc": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "nirvana:weed_crate": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.85
+  },
+  "nirvana:white_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:white_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:wild_hemp": {
+    "maxWaterDepth": 1,
+    "implosionChance": 0.85
+  },
+  "nirvana:woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:yellow_hemp_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
+  "nirvana:yellow_woven_burlap": {
+    "maxWaterDepth": 8,
+    "implosionChance": 0.85
+  },
   "northstar:amethyst_crystal": {
     "maxWaterDepth": 67,
     "implosionChance": 0.6
@@ -37292,6 +37868,30 @@
   "supplementaries:wind_vane": {
     "maxWaterDepth": 161,
     "implosionChance": 0.05
+  },
+  "tacz:gun_smith_table": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "tacz:statue": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.74333334
+  },
+  "tacz:target": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "tacz:workbench_a": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "tacz:workbench_b": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
+  },
+  "tacz:workbench_c": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.85
   },
   "tfmg:accumulator": {
     "maxWaterDepth": 120,
