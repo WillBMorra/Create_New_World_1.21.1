@@ -1,14 +1,7 @@
 ==== Connector Mixin Patch Audit Summary ====
-Successful: 1
+Successful: 0
 Partial: 0
 Failed: 0
-Success rate: 100,00%        Accuracy: 100,00%
+Success rate: NaN%        Accuracy: NaN%
 =============================================
-
-Mixin method folk/sisby/antique_atlas/mixin/MixinHeldItemRenderer enableFirstPersonAtlasRendering(ZLnet/minecraft/client/player/AbstractClientPlayer;FFLnet/minecraft/world/InteractionHand;FLnet/minecraft/world/item/ItemStack;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)Z
-  >> Using org.sinytra.adapter.patch.processor.MixinTypeProcessor
-     - Modify type to Lorg/sinytra/adapter/runtime/inject/ModifyInstanceofValue;
-  >> Using org.sinytra.adapter.patch.processor.PropertyProcessor
-     - Set property 'method' to: MethodQualifier[owner=null, name=renderArmWithItem, desc=(Lnet/minecraft/client/player/AbstractClientPlayer;FFLnet/minecraft/world/InteractionHand;FLnet/minecraft/world/item/ItemStack;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V]
-     - Set property 'at' to: AtData{value=sinytra:INSTANCEOF, target=net/minecraft/world/item/MapItem}
 
