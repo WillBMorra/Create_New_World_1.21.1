@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "mod_list_hash": "-1667140222",
-  "calculated_at": 1785078236343,
+  "mod_list_hash": "-2134911452",
+  "calculated_at": 1785159434701,
   "profiles": {
     "ends_delight:fried_dragon_egg": {
       "grain": 7.2000003,
@@ -198,9 +198,6 @@
       "fruit": 0.5,
       "sugar": 0.5,
       "water": 1.0
-    },
-    "northstar:chocolate_ice_cream_bucket": {
-      "water": 1.1
     },
     "minecraft:beetroot_soup": {
       "water": 1.1
@@ -502,10 +499,6 @@
       "sugar": 0.55,
       "water": 1.0
     },
-    "northstar:strawberry_ice_cream_bucket": {
-      "fruit": 7.6,
-      "sugar": 1.5
-    },
     "minecraft:cooked_salmon": {
       "protein": 3.6000001
     },
@@ -528,6 +521,9 @@
       "sugar": 4.4,
       "water": 1.0
     },
+    "northstar:chocolate_ice_cream": {
+      "water": 1.1
+    },
     "alexsmobs:boiled_emu_egg": {
       "grain": 1.2,
       "protein": 0.8,
@@ -535,9 +531,6 @@
       "fruit": 0.4,
       "sugar": 0.4,
       "water": 1.0
-    },
-    "northstar:chocolate_ice_cream": {
-      "water": 1.1
     },
     "brewinandchewin:glow_berry_marmalade": {
       "fruit": 6.2400002,
@@ -864,11 +857,11 @@
       "sugar": 0.5,
       "water": 1.0
     },
-    "brewinandchewin:glittering_grenadine": {
+    "brewinandchewin:pale_jane": {
       "sugar": 4.8,
       "water": 1.3
     },
-    "brewinandchewin:pale_jane": {
+    "brewinandchewin:glittering_grenadine": {
       "sugar": 4.8,
       "water": 1.3
     },
@@ -1177,20 +1170,20 @@
       "sugar": 0.6,
       "water": 1.0
     },
-    "minecraft:honey_bottle": {
-      "grain": 1.8000001,
-      "protein": 1.2,
-      "vegetable": 1.2,
-      "fruit": 0.6,
-      "sugar": 6.4,
-      "water": 1.0
-    },
     "nirvana:weed_brownie": {
       "grain": 0.6,
       "protein": 0.4,
       "vegetable": 0.4,
       "fruit": 0.2,
       "sugar": 4.8,
+      "water": 1.0
+    },
+    "minecraft:honey_bottle": {
+      "grain": 1.8000001,
+      "protein": 1.2,
+      "vegetable": 1.2,
+      "fruit": 0.6,
+      "sugar": 6.4,
       "water": 1.0
     },
     "farmersdelight:glow_berry_custard": {
@@ -2749,14 +2742,6 @@
       "vegetable": 3.8999999,
       "fruit": 1.8000001,
       "sugar": 1.6500001,
-      "water": 1.0
-    },
-    "northstar:vanilla_ice_cream_bucket": {
-      "grain": 1.2,
-      "protein": 0.8,
-      "vegetable": 0.8,
-      "fruit": 0.4,
-      "sugar": 0.4,
       "water": 1.0
     },
     "farm_and_charm:lamb_with_corn": {

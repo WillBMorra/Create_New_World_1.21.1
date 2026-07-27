@@ -15493,6 +15493,10 @@
     "maxWaterDepth": 67,
     "implosionChance": 0.6
   },
+  "drivebywiretypewriter:typewriter_hub": {
+    "maxWaterDepth": 26,
+    "implosionChance": 0.84
+  },
   "dynamiclights:lit_water": {
     "maxWaterDepth": 300,
     "implosionChance": 0.05
@@ -33389,6 +33393,10 @@
     "maxWaterDepth": 120,
     "implosionChance": 0.28
   },
+  "northstar:jet_engine": {
+    "maxWaterDepth": 120,
+    "implosionChance": 0.28
+  },
   "northstar:large_fan": {
     "maxWaterDepth": 241,
     "implosionChance": 0.05
@@ -33929,14 +33937,6 @@
     "maxWaterDepth": 67,
     "implosionChance": 0.6
   },
-  "northstar:rocket_thruster": {
-    "maxWaterDepth": 120,
-    "implosionChance": 0.28
-  },
-  "northstar:rocket_waypoint": {
-    "maxWaterDepth": 67,
-    "implosionChance": 0.6
-  },
   "northstar:small_lunar_sapphire_bud": {
     "maxWaterDepth": 44,
     "implosionChance": 0.73333335
@@ -34028,10 +34028,6 @@
   "northstar:titanium_tetrachloride": {
     "maxWaterDepth": 300,
     "implosionChance": 0.05
-  },
-  "northstar:titanium_trapdoor": {
-    "maxWaterDepth": 1,
-    "implosionChance": 0.85
   },
   "northstar:tower_fungus": {
     "maxWaterDepth": 1,

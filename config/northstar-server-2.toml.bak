@@ -56,14 +56,14 @@ spaceAtlasMaxWaypoints = 256
 	landingMaxSafeSpeed = 5.0
 	#.
 	#The fraction of blocks to explode when a rocket crash lands. Set to zero to disable.
-	# Default: 0.004999999888241291
+	# Default: 0.10000000149011612
 	# Range: 0.0 ~ 1.0
-	explosionFraction = 0.004999999888241291
+	rocketExplosionFraction = 0.10000000149011612
 	#.
 	#The size of individual explosions when a rocket crash lands.
-	# Default: 8
+	# Default: 10
 	# Range: > 1
-	explosionSize = 8
+	rocketExplosionSize = 10
 
 	#.
 	#Fuel properties for rockets
@@ -83,11 +83,6 @@ spaceAtlasMaxWaypoints = 256
 
 #.
 [gameplay]
-	#.
-	#How fast should planets move in the telescope screen
-	# Default: 10.0
-	# Range: 0.0 ~ 3.4028234663852886E38
-	telescopePlanetSpeed = 10.0
 	#.
 	#The amount of oxygen that can be stored in spacesuits, uses 1 mB/second
 	# Default: 1800

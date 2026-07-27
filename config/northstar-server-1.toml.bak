@@ -56,14 +56,14 @@ spaceAtlasMaxWaypoints = 256
 	landingMaxSafeSpeed = 5.0
 	#.
 	#The fraction of blocks to explode when a rocket crash lands. Set to zero to disable.
-	# Default: 0.10000000149011612
+	# Default: 0.004999999888241291
 	# Range: 0.0 ~ 1.0
-	rocketExplosionFraction = 0.10000000149011612
+	explosionFraction = 0.004999999888241291
 	#.
 	#The size of individual explosions when a rocket crash lands.
-	# Default: 10
+	# Default: 8
 	# Range: > 1
-	rocketExplosionSize = 10
+	explosionSize = 8
 
 	#.
 	#Fuel properties for rockets
@@ -107,6 +107,11 @@ spaceAtlasMaxWaypoints = 256
 	#.
 	#If enabled, triggers a collision with stopped projectiles in zero gravity dimensions. Causes arrows to despawn, potions / experience bottles to explode, loyalty tridents to return, etc...
 	removeStalledProjectiles = true
+	#.
+	#How fast should planets move in the telescope screen
+	# Default: 10.0
+	# Range: 0.0 ~ 3.4028234663852886E38
+	telescopePlanetSpeed = 10.0
 
 #.
 [sealer]
