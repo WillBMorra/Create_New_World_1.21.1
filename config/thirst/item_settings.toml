@@ -110,45 +110,40 @@
 ["alcocraft:hop_beer", 5, 8],
 ["alcocraft:wheat_beer", 5, 8],
 ["alcocraft:barley_beer", 5, 8],
+["alcocraftplus:keg", 8, 13],
+["alcocraftplus:kvass", 8, 13],
+["alcocraftplus:chorus_ale", 5, 7],
+["alcocraftplus:digger_bitter", 6, 9],
+["alcocraftplus:drowned_ale", 6, 9],
+["alcocraftplus:dry_seeds", 6, 9],
+["alcocraftplus:hop", 6, 9],
+["alcocraftplus:hop_seeds", 6, 9],
+["alcocraftplus:ice_beer", 6, 9],
+["alcocraftplus:leprechaun_cider", 6, 9],
+["alcocraftplus:magnet_pilsner", 5, 7],
+["alcocraftplus:mug", 5, 7],
+["alcocraftplus:nether_porter", 8, 13],
+["alcocraftplus:nether_star_lager", 8, 13],
+["alcocraftplus:night_rauch", 7, 9],
+["alcocraftplus:sun_pale_ale", 7, 9],
+["alcocraftplus:wither_stout", 7, 9],
+["cocktailsdelight:blue_curacao", 4, 5],
+["cocktailsdelight:boilermaker", 4, 5],
+["cocktailsdelight:hops", 4, 5],
+["cocktailsdelight:malt", 4, 5],
+["cocktailsdelight:malt_bag", 4, 5],
+["cocktailsdelight:nut_brown_ale", 4, 5],
+["cocktailsdelight:reda_ale", 6, 8],
+["cocktailsdelight:red_grapes", 6, 9],
+["farmersdelight:chocolate_pie", -5, 0],
+["farmersdelight:tomato_sauce", 5, 8],
 ]
 
 
 [Foods]
 	#Defines items that will recover thirst when eaten
 	#Format: [["item-id-1", hydration-amount, quenching-amount], ["item-id-2", hydration-amount, quenching-amount], ...etc]
-	foods = [["minecraft:apple", 2, 3], ["minecraft:golden_apple", 2, 3], ["minecraft:enchanted_golden_apple", 2, 3], ["minecraft:melon_slice", 4, 5], ["minecraft:carrot", 1, 2], ["minecraft:mushroom_stew", 2, 3], ["minecraft:rabbit_stew", 2, 3], ["minecraft:beetroot_soup", 5, 7], ["minecraft:beetroot", 1, 2], ["minecraft:sweet_berries", 1, 2], ["minecraft:glow_berries", 1, 2], ["minecraft:golden_carrot", 1, 2], ["farmersdelight:pumpkin_slice", 2, 1], ["farmersdelight:cabbage_leaf", 1, 2], ["farmersdelight:melon_popsicle", 7, 9], ["farmersdelight:fruit_salad", 6, 8], ["farmersdelight:tomato_sauce", 4, 5], ["farmersdelight:mixed_salad", 4, 5], ["farmersdelight:beef_stew", 4, 5], ["farmersdelight:chicken_soup", 4, 5], ["farmersdelight:vegetable_soup", 4, 5], ["farmersdelight:fish_stew", 4, 5], ["farmersdelight:pumpkin_soup", 4, 5], ["farmersdelight:baked_cod_stew", 4, 5], ["farmersdelight:noodle_soup", 4, 5], ["collectorsreap:lime_slice", 1, 2], ["collectorsreap:lime", 2, 3], ["collectorsreap:portobello_rice_soup", 6, 8], ["collectorsreap:lime_popsicle", 7, 9],
-	["farmersdelight:onion_soup", 4, 6],
-["create_winery:red_grapes", 2, 3],
-["create_winery:white_grapes", 2, 3],
-["cocktailsdelight:red_grapes", 2, 3],
-["cocktailsdelight:white_grapes", 2, 3],
-["cocktailsdelight:juniper_berries", 1, 2],
-["culturaldelights:avocado", 2, 3],
-["culturaldelights:corn", 1, 2],
-["culturaldelights:cucumber", 2, 3],
-["culturaldelights:eggplant", 2, 3],
-["culturaldelights:tomato", 2, 3],
-
-["culturaldelights:fruit_salad", 6, 8],
-["culturaldelights:corn_chowder", 5, 7],
-["culturaldelights:vegetable_stew", 5, 7],
-["culturaldelights:fish_stew", 5, 7],
-["chefsdelight:chicken_broth", 3, 5],
-["chefsdelight:beef_broth", 3, 5],
-["chefsdelight:vegetable_broth", 3, 5],
-
-["chefsdelight:tomato_soup", 5, 7],
-["chefsdelight:vegetable_soup", 5, 7],
-["chefsdelight:seafood_soup", 5, 7],
-
-["chefsdelight:mixed_salad", 4, 6],
-["chefsdelight:fruit_salad", 6, 8],
-["farmersdelight:onion_soup", 4, 6],
-["farmersdelight:bone_broth", 3, 5],
-["farmersdelight:tomato", 2, 3],
-["farmersdelight:cabbage", 2, 3],
-["alexsmobs:banana", 2, 3],
-["alexsmobs:cooked_lobster_tail", 1, 2]
+	foods = [["minecraft:apple", 2, 3], ["minecraft:golden_apple", 2, 3], ["farmersdelight:beef_stew", 4, 5], ["farmersdelight:tomato", 4, 7]
 ]
 
 [Blacklist]

@@ -1,5 +1,0 @@
-[
-  {"version":1},
-  {"ingredient":{"id":"simulated:linked_typewriter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"drivebywiretypewriter:typewriter_hub"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]
