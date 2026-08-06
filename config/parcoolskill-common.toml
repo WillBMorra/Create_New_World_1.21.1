@@ -1,0 +1,125 @@
+wild_strike_enabled = true
+sneaky_strike_enabled = true
+dropkick_enabled = true
+heel_hook_enabled = true
+bash_enabled = true
+backflip_enabled = true
+cleave_enabled = true
+flick_flack_enabled = true
+# Default: 50
+# Range: > 0
+wild_strike_stamina_consumption = 50
+# Default: 400
+# Range: > 0
+sneaky_strike_stamina_consumption = 400
+# Default: 50
+# Range: > 0
+dropkick_stamina_consumption = 50
+# Default: 150
+# Range: > 0
+heel_hook_stamina_consumption = 150
+# Default: 400
+# Range: > 0
+bash_stamina_consumption = 400
+# Default: 400
+# Range: > 0
+backflip_stamina_consumption = 400
+# Default: 500
+# Range: > 0
+cleave_stamina_consumption = 500
+# Default: 300
+# Range: > 0
+flick_flack_stamina_consumption = 300
+# Default: 2.0
+# Range: 0.0 ~ Infinity
+wild_strike_damage_multiplier = 2.0
+# Default: 10
+# Range: > 0
+wild_strike_parry_duration = 10
+# Default: 20
+# Range: > 0
+sneaky_strike_ready_duration = 20
+# Default: 2.0
+# Range: 0.0 ~ Infinity
+sneaky_strike_damage_multiplier = 2.0
+# Default: 3.0
+# Range: 0.0 ~ Infinity
+sneaky_strike_backstab_damage_multiplier = 3.0
+# Default: 4.0
+# Range: 0.0 ~ Infinity
+slide_skill_damage_base = 4.0
+# Default: 1.0
+# Range: 0.0 ~ Infinity
+slide_skill_damage_multiplier = 1.0
+# Default: 10
+# Range: > 0
+slide_skill_extra_invulnerable_duration = 10
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+slide_skill_bullet_time_scale = 0.25
+# Default: 80
+# Range: > 0
+slide_skill_bullet_time_duration = 80
+# Default: 2.0
+# Range: 0.0 ~ Infinity
+dropkick_knockback_base = 2.0
+# Default: 60
+# Range: > 0
+heel_hook_slowdown_duration = 60
+# Default: 2
+# Range: 0 ~ 255
+heel_hook_slowdown_amplifier = 2
+# Default: 120
+# Range: > 0
+bash_vulnerable_duration = 120
+# Default: 60
+# Range: > 0
+backflip_skill_duration = 60
+# Default: 80
+# Range: > 0
+backflip_cooldown_duration = 80
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+backflip_bullet_time_scale = 0.25
+# Default: 60
+# Range: > 0
+backflip_bullet_time_duration = 60
+# Default: 10
+# Range: 0 ~ 18
+cleave_charge_duration = 10
+# Default: 10
+# Range: > 0
+cleave_attack_duration = 10
+# Default: 0.5
+# Range: 0.0 ~ Infinity
+cleave_range_multiplier_addition = 0.5
+# Default: 1
+# Range: > 0
+cleave_hit_count_base = 1
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+cleave_bullet_time_scale = 0.25
+# Default: 20
+# Range: > 0
+cleave_bullet_time_duration = 20
+# Default: 0.5
+# Range: 0.0 ~ Infinity
+flick_flack_speed_multiplier_addition = 0.5
+# Default: 120
+# Range: > 0
+flick_flack_neutralized_duration = 120
+# Default: 10
+# Range: > 0
+flick_flack_parry_duration = 10
+# Default: 0.5
+# Range: 0.0 ~ Infinity
+vulnerable_damage_multiplier_addition = 0.5
+# Default: 0.25
+# Range: 0.0 ~ Infinity
+vulnerable_damage_multiplier_addition_growth = 0.25
+# Default: 0.25
+# Range: 0.0 ~ Infinity
+neutralized_damage_multiplier_reduction = 0.25
+# Default: 0.15
+# Range: 0.0 ~ Infinity
+neutralized_damage_multiplier_reduction_growth = 0.15
