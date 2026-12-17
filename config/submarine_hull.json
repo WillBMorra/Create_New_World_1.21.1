@@ -16269,6 +16269,14 @@
     "maxWaterDepth": 1,
     "implosionChance": 0.85
   },
+  "exposure:lightroom": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.85
+  },
+  "exposuredetective:board": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.76
+  },
   "farm_and_charm:baked_lamb_ham_block": {
     "maxWaterDepth": 8,
     "implosionChance": 0.85

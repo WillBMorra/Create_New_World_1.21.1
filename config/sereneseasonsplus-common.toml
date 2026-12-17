@@ -33,6 +33,8 @@
 [seasonalDaylightCycle]
 	#Enable seasonal daylight cycle. This will change the length of day and night based on the current season.
 	enableSeasonalDaylightCycle = true
+	#Allow Serene Seasons Plus to update Better Days daySpeed/nightSpeed at runtime using reflection. Disable this if you want Better Days to fully own time speed behavior.
+	enableBetterDaysDynamicTimeCompat = true
 	#If true, the day and night lengths will be determined by the custom values set below. If false, the day and night lengths will be determined by the season.
 	customCycleLength = false
 	#Custom day length in ticks. Only used if seasonal daylight cycle is disabled.
@@ -43,5 +45,3 @@
 	# Default: 1.0
 	# Range: 0.05 ~ 100.0
 	customNightLength = 1.0
-	#Allow Serene Seasons Plus to update Better Days daySpeed/nightSpeed at runtime using reflection. Disable this if you want Better Days to fully own time speed behavior.
-	enableBetterDaysDynamicTimeCompat = true

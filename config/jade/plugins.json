@@ -59,9 +59,6 @@
   "enhancedcats": {
     "cat_stats": true
   },
-  "camerapture": {
-    "picture_frame": true
-  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -71,9 +68,6 @@
   },
   "immersiveengineering": {
     "multiblock_icon": true
-  },
-  "supplementaries": {
-    "hat_stand": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -92,6 +86,19 @@
     "wild_bush_tooltips": true,
     "hamster_genetics": true
   },
+  "balm": {
+    "jade": true
+  },
+  "camerapture": {
+    "picture_frame": true
+  },
+  "exposure": {
+    "lightroom": true,
+    "photograph_frame": true
+  },
+  "supplementaries": {
+    "hat_stand": true
+  },
   "corpse": {
     "corpse": true
   },
@@ -102,9 +109,6 @@
     "preservation_chamber": true,
     "milk_jar": true,
     "toaster": true
-  },
-  "balm": {
-    "jade": true
   },
   "storagedrawers": {
     "display.stacklimit": true,

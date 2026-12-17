@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"create:industrial_iron_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simulated:swivel_bearing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createdeco:industrial_iron_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_aeronautics_toolgun:magnetic_gun"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_aeronautics_toolgun:survival_structure_tool"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

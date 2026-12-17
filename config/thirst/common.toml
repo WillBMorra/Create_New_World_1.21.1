@@ -47,6 +47,8 @@
 	runningWaterPurificationAmount = 1
 
 ["Purity-related Effects"]
+	#Purity for drinks that normally have purity but for whatever reason don't have a value set
+	defaultPurity = 2
 	#Whether player should gain hydration even if they recieved a purity-related debuff
 	quenchThirstWhenDebuffed = true
 	#% of getting poisoned after drinking dirty water
@@ -65,8 +67,6 @@
 	purifiedPoisonPercentage = 0
 	#% of getting sick (hunger and nausea) after drinking purified water
 	purifiedNauseaPercentage = 0
-	#Purity for drinks that normally have purity but for whatever reason don't have a value set
-	defaultPurity = 2
 
 ["Purification levels"]
 	#How many levels of purification are added after boiling in a kettle

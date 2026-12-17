@@ -1,8 +1,8 @@
 {
   "quality": {
-    "weather_quality": "FANCY",
+    "weather_quality": "DEFAULT",
     "leaves_quality": "FAST",
-    "enable_vignette": false,
+    "enable_vignette": true,
     "use_closest_point_entity_sort": false
   },
   "advanced": {

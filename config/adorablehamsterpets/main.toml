@@ -110,7 +110,7 @@ forceBreedingOverlay = false
 # How much the baby's base color tends to deviate from the exact mathematical center between its parents. Higher values mean the baby could look much more like Parent A or Parent B, rather than a perfect mix.
 geneticVariance = 0.1
 # How much random 'scatter' is added to the baby's color across all dimensions (Hue, Saturation, Brightness). Higher values mean the baby could end up a completely unexpected color instead of a mixture between the two parents.
-geneticMutationRate = 0.4
+geneticMutationRate = 0.3
 # How many theoretical babies the 3D visualizer calculates every tick (20 ticks = 1 second) to build the probability particle cloud. Each particle spawned represents a baby hamster. Higher numbers create a denser, clearer picture of the genetic potential.
 simulatedOffspringPerTick = 20
 # If true, the particles used in the genetics visualization command to mark the edge of the cylinder will spawn continuously. If false, they will only spawn for the first second to indicate the edges, then they will disappear.
@@ -240,9 +240,7 @@ bedWakeUpCooldown = 300
 # Warns you if you try to place a Hamster Bed before linking it to a hamster.
 warnOnUnlinkedBedPlacement = true
 # A list of players who have already received the 'unlinked bed' warning. Delete your name to experience it all over again.
-playersWhoHaveSeenUnlinkedBedWarning = [
-    "drochkalegenda"
-]
+playersWhoHaveSeenUnlinkedBedWarning = [  ]
 # How often a sitting hamster gets the sudden urge to clean. It's a 1-in-X chance per tick, so lower numbers mean a higher chance of it happening. (e.g., 1200 = roughly once per minute).
 cleaningChanceDenominator = 1200
 # How often a sitting hamster playfully rolls onto its back. It's a 1-in-X chance per tick, so lower numbers mean a higher chance of it happening. (e.g., 1200 = roughly once per minute)

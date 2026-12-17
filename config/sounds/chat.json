@@ -21,8 +21,7 @@
 		"soundEvent": "minecraft:block.note_block.chime"
 	},
 	"mentionKeywords": [
-		"@Will_Morrone",
-		"@Steve"
+		"@Will_Morrone"
 	],
 	"ignoreSystemChats": false,
 	"enableChatSoundCooldown": false,

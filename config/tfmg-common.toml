@@ -3,45 +3,20 @@
 [machines]
 	#.
 	#.
-	#Changes the radius fire extinguishers can remove fire in.
-	# Default: 1
-	# Range: > 0
-	fireExtinguisherClearRadius = 1
-	#.
 	#Sets the internal resistance of the electric motor.
 	# Default: 30.0
 	# Range: 0.0 ~ 3.4028234663852886E38
 	electricMotorInternalResistance = 30.0
-	#.
-	#Determines the maximum size of coke ovens.
-	# Default: 5
-	# Range: > 1
-	cokeOvenMaxSize = 5
 	#.
 	#What voltage is created when FE is converted.
 	# Default: 230
 	# Range: > 1
 	forgeEnergyConversionVoltage = 230
 	#.
-	#The minimum electric current that will make electrolyzers operational.
-	# Default: 5
-	# Range: > 1
-	electrolysisMinimumCurrent = 5
-	#.
 	#The maximum length of engines.
 	# Default: 5
 	# Range: > 1
 	engineMaxLength = 5
-	#.
-	#Y level surface scanner scan at.
-	# Default: -64
-	# Range: > -512
-	surfaceScannerScanDepth = -64
-	#.
-	#How much FE can polarizer charge per tick.
-	# Default: 1000
-	# Range: > 1
-	polarizerItemChargingRate = 1000
 
 	#.
 	#Accumulator
@@ -56,7 +31,7 @@
 	#Firebox
 	[machines.firebox]
 		#.
-		#If set to true,fireboxes will require exhaust management.
+		#If set to true, fireboxes will require exhaust management.
 		fireboxExhaustRequirement = true
 		#.
 		#Determines the amount of fuel a firebox needs to run for 3 seconds.
@@ -72,6 +47,21 @@
 		# Default: 1.0
 		# Range: 0.0 ~ 3.4028234663852886E38
 		engineLoudness = 1.0
+		#.
+		#Modifier of engine fuel consumption in %.
+		# Default: 100.0
+		# Range: 0.0 ~ 3.4028234663852886E38
+		engineFuelConsumption = 100.0
+		#.
+		#Modifier of engine stress capacity in %.
+		# Default: 100.0
+		# Range: 0.0 ~ 3.4028234663852886E38
+		enginePower = 100.0
+		#.
+		#Modifier of engine power generation in %.
+		# Default: 100.0
+		# Range: 0.0 ~ 3.4028234663852886E38
+		engineElectricPower = 100.0
 
 	#.
 	#Generators
@@ -116,15 +106,94 @@
 		# Range: > 1
 		blastFurnaceFuelConsumption = 600
 
+	#.
+	#Chemical Vat
+	[machines.chemical_vat]
+		#.
+		#Minimum current required for an Electrode Holder to operate.
+		# Default: 5
+		# Range: > 1
+		electrolysisMinimumCurrent = 5
+		#.
+		#The minimum current required for a Freezer to operate.
+		# Default: 3
+		# Range: > 1
+		freezerMinimumCurrent = 3
+		#.
+		#The minimum RPM required for a Compressor to operate.
+		# Default: 120
+		# Range: > 1
+		compressorMinimumRPM = 120
+		#.
+		#The minimum RPM required for an Industrial Mixer to operate.
+		# Default: 30
+		# Range: > 1
+		industrialMixerMinimumRPM = 30
+
+	#.
+	#Surface Scanner
+	[machines.surface_scanner]
+		#.
+		#The minimum RPM required for a Surface Scanner to operate.
+		# Default: 64
+		# Range: > 1
+		surfaceScannerMinimumRPM = 64
+
+	#.
+	#Coke Oven
+	[machines.coke_oven]
+		#.
+		#Determines the maximum size of coke ovens.
+		# Default: 5
+		# Range: > 1
+		cokeOvenMaxSize = 5
+
+	#.
+	#Distillation Tower
+	[machines.distillation_tower]
+		#.
+		#The amount of ticks to decrement before the Distillation Tower can process a recipe, affected by heat level.
+		# Default: 1200
+		# Range: > 20
+		distillationRecipeGapTicks = 1200
+
+	#.
+	#Config options for TFMG's World Generation
+	[worldgen.v1]
+
+		#.
+		[worldgen.v1.toggles]
+			#Toggle individual world generation features.
+			oil_deposits = true
+			oil_wells = true
+			lead_ore = true
+			nickel_ore = true
+			lithium_ore = true
+			bauxite = true
+			galena = true
+			lignite = true
+			fireclay = true
+			sulfur = true
+			nether_fireclay = true
+
+		#.
+		#Oil Deposits
+		[worldgen.v1.oilDeposits]
+			#.
+			#Sets the maximum oil reserves a reservoir can have.
+			# Default: 10000
+			# Range: > 1000
+			depositMaxReserves = 10000
+			#.
+			#Makes oil reservoirs bottomless.
+			infiniteDeposits = false
+
 #.
-#Worldgen Settings
-[deposits]
+#Config options for TFMG's equipment
+[equipment]
 	#.
 	#.
-	#Sets the maximum oil reserves a deposit can have.
-	# Default: 10000
-	# Range: > 1000
-	depositMaxReserves = 10000
-	#.
-	#Makes deposits bottomless.
-	infiniteDeposits = false
+	#Changes the radius fire extinguishers can remove fire in.
+	# Default: 1
+	# Range: > 0
+	fireExtinguisherClearRadius = 1

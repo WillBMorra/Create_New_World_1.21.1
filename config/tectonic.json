@@ -29,9 +29,9 @@
   },
   "continents": {
     // Horizontally scales continents. Lower values = larger continents and oceans between them.
-    "continents_scale": 0.13,
+    "continents_scale": 0.07999999821186066,
     // Horizontally scales erosion, primarily impacting mountains. Lower values = thicker mountain ranges and terrain between them.
-    "erosion_scale": 0.25,
+    "erosion_scale": 0.2199999988079071,
     // The threshold where plateau terrain becomes flatter terrain. Positive numbers favor flat terrain and negative numbers favor plateau terrain.
     "flat_terrain_skew": 0.1,
     // Some jungles generate massive pillars that can extend upwards of a hundred blocks tall.
@@ -57,19 +57,19 @@
     // When disabled, the mod lays dormant and does nothing. Game restart required!
     "mod_enabled": true,
     // Offsets the y-level snow in cold biomes like Taigas starts at.
-    "snow_start_offset": 128
+    "snow_start_offset": 256
   },
   "global_terrain": {
     // Increases the effects of Vertical Scale on mountainous terrain. This will increase the scale of mountains and plateaus faster than lowlands.
     "elevation_boost": 0.0,
     // Rare, deep underground tunnels of lava sometimes generate at the bottom of the world.
     "lava_tunnels": true,
-    "max_y": 320,
+    "max_y": 896,
     "min_y": -64,
     // Greatly smoothens out the terrain like Tectonic v2, removing staircasing artifacts at the cost of strange/broken generation in deep oceans and windswept biomes.
     "ultrasmooth": false,
     // Vertically stretches terrain above sea level. Doubling this value will double the surface's height at a given point from sea level.
-    "vertical_scale": 1.125
+    "vertical_scale": 1.75
   },
   "islands": {
     "enabled": true,

@@ -1,7 +1,8 @@
 {
   "last_acknowledged_update": "0.0.0",
-  "manifest_etag": "\"54b834dd93fc7eca13544b8fe8d453081d8350ab9291f64215327ee6c09a3508\"",
+  "manifest_etag": "\"942fcf6d615d945c4278d948d53dbb6c8673b61b30b2b908e01714c154514e8d\"",
   "seen_ids": [
+    "update-3.7.0",
     "whats-new-3.4.0",
     "whats-new-3.5.0",
     "whats-new-3.6.0",

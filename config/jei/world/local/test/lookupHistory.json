@@ -1,9 +1,0 @@
-[
-  {"version":1},
-  {"ingredient":{"id":"scguns:anthralite_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"scguns:heavy_gun_barrel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"scguns:big_bore","components":{"minecraft:custom_data":{"AmmoCount":1,"DrawnTick":18,"GeckoLibID":2,"IsDrawing":1,"IsDrawn":1}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"parcool:zipline_rope","components":{"parcool:zipline_color":{"color":-393218}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:chain"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"parcool:wooden_zipline_hook"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]

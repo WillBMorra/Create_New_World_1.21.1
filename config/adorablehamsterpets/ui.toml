@@ -8,8 +8,7 @@ enableAutoGuidebookDeliveryFallback = true
 playersWhoHaveSeenGuidebookWarning = [
     "Will_Morrone",
     "don",
-    "0Blackeknight0",
-    "drochkalegenda"
+    "Kork-mega"
 ]
 # How long (in ticks) I wait before realizing you're book-less and panicking. 3600 = 3 minutes.
 guidebookWarningTimer = 3600
