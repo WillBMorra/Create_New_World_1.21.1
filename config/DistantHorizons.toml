@@ -837,7 +837,7 @@ _version = 6
 				# Note: this is a best effort number. 
 				# The actual render distance may be above or below this number 
 				# depending on your other graphic settings.
-				lodChunkRenderDistanceRadius = 256
+				lodChunkRenderDistanceRadius = 194
 				#
 				# How should the sides and bottom of grass block LODs render? 
 				# 

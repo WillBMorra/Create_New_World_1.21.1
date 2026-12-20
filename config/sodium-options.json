@@ -1,6 +1,6 @@
 {
   "quality": {
-    "weather_quality": "DEFAULT",
+    "weather_quality": "FAST",
     "leaves_quality": "FAST",
     "enable_vignette": true,
     "use_closest_point_entity_sort": false

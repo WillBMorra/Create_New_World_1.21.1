@@ -1,0 +1,18 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"scguns:trenchur","components":{"minecraft:custom_data":{"AmmoCount":30}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmerspizzeria:raw_funghi"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmerspizzeria:dough_bacon_pepperoni"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:longarm","components":{"minecraft:custom_data":{"AmmoCount":30}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:repeating_musket","components":{"minecraft:custom_data":{"AmmoCount":30}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:doublet","components":{"minecraft:custom_data":{"AmmoCount":30}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmersdelight:tomato_sauce"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:millstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:cogwheel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:andesite_alloy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:andesite_casing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dndecor:limestone_millstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:flint"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"smallships:oak_drakkar"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"smallships:spruce_drakkar"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
