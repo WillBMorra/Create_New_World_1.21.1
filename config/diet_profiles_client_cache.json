@@ -1,7 +1,7 @@
 {
   "version": "1.1",
-  "mod_list_hash": "170658924",
-  "calculated_at": 1797790150606,
+  "mod_list_hash": "-923791876",
+  "calculated_at": 1797950044771,
   "profiles": {
     "ends_delight:fried_dragon_egg": {
       "grain": 7.2000003,
@@ -888,11 +888,11 @@
       "sugar": 0.5,
       "water": 1.0
     },
-    "brewinandchewin:pale_jane": {
+    "brewinandchewin:glittering_grenadine": {
       "sugar": 4.8,
       "water": 1.3
     },
-    "brewinandchewin:glittering_grenadine": {
+    "brewinandchewin:pale_jane": {
       "sugar": 4.8,
       "water": 1.3
     },
@@ -1983,14 +1983,6 @@
       "vegetable": 0.52,
       "fruit": 0.24000001,
       "sugar": 6.16,
-      "water": 1.0
-    },
-    "mowziesmobs:glowing_jelly": {
-      "grain": 0.3,
-      "protein": 0.2,
-      "vegetable": 0.2,
-      "fruit": 0.1,
-      "sugar": 4.4,
       "water": 1.0
     },
     "oceansdelight:cooked_guardian_tail": {

@@ -16,7 +16,218 @@
     }
   },
   "structures": {
-    "structures": {}
+    "structures": {
+      "minecraft:pillager_outposts": {
+        "spacing": 32,
+        "separation": 8,
+        "salt": 165745296,
+        "disabled": false
+      },
+      "minecraft:ocean_monuments": {
+        "spacing": 32,
+        "separation": 5,
+        "salt": 10387313,
+        "disabled": false
+      },
+      "explorify:mangrove_huts": {
+        "spacing": 28,
+        "separation": 12,
+        "salt": 2063493658,
+        "disabled": false
+      },
+      "minecraft:desert_pyramids": {
+        "spacing": 32,
+        "separation": 8,
+        "salt": 14357617,
+        "disabled": false
+      },
+      "explorify:supply_caches": {
+        "spacing": 32,
+        "separation": 20,
+        "salt": 12413523,
+        "disabled": false
+      },
+      "explorify:taverns": {
+        "spacing": 36,
+        "separation": 18,
+        "salt": 15731481,
+        "disabled": false
+      },
+      "explorify:badlands_pyramids": {
+        "spacing": 32,
+        "separation": 12,
+        "salt": 63294721,
+        "disabled": false
+      },
+      "snowyspirit:gingerbread_house": {
+        "spacing": 35,
+        "separation": 24,
+        "salt": 784921483,
+        "disabled": false
+      },
+      "explorify:ruins": {
+        "spacing": 48,
+        "separation": 24,
+        "salt": 1428017473,
+        "disabled": false
+      },
+      "minecraft:villages": {
+        "spacing": 34,
+        "separation": 8,
+        "salt": 10387312,
+        "disabled": false
+      },
+      "scguns:aboveground_medium": {
+        "spacing": 60,
+        "separation": 25,
+        "salt": 109345295,
+        "disabled": false
+      },
+      "scguns:trench": {
+        "spacing": 90,
+        "separation": 50,
+        "salt": 109344445,
+        "disabled": false
+      },
+      "minecraft:buried_treasures": {
+        "spacing": 1,
+        "separation": 0,
+        "salt": 0,
+        "disabled": false
+      },
+      "supplementaries:road_signs": {
+        "spacing": 19,
+        "separation": 10,
+        "salt": 431041526,
+        "disabled": false
+      },
+      "explorify:watchtowers": {
+        "spacing": 48,
+        "separation": 24,
+        "salt": 17906333,
+        "disabled": false
+      },
+      "minecraft:mineshafts": {
+        "spacing": 1,
+        "separation": 0,
+        "salt": 0,
+        "disabled": false
+      },
+      "minecraft:ruined_portals": {
+        "spacing": 40,
+        "separation": 15,
+        "salt": 34222645,
+        "disabled": false
+      },
+      "explorify:campsites": {
+        "spacing": 32,
+        "separation": 16,
+        "salt": 51363271,
+        "disabled": false
+      },
+      "explorify:guide_posts": {
+        "spacing": 32,
+        "separation": 10,
+        "salt": 31205983,
+        "disabled": false
+      },
+      "minecraft:ocean_ruins": {
+        "spacing": 20,
+        "separation": 8,
+        "salt": 14357621,
+        "disabled": false
+      },
+      "minecraft:woodland_mansions": {
+        "spacing": 80,
+        "separation": 20,
+        "salt": 10387319,
+        "disabled": false
+      },
+      "minecraft:trial_chambers": {
+        "spacing": 34,
+        "separation": 12,
+        "salt": 94251327,
+        "disabled": false
+      },
+      "minecraft:swamp_huts": {
+        "spacing": 32,
+        "separation": 8,
+        "salt": 14357620,
+        "disabled": false
+      },
+      "explorify:desert_shrines": {
+        "spacing": 24,
+        "separation": 8,
+        "salt": 89294828,
+        "disabled": false
+      },
+      "minecraft:shipwrecks": {
+        "spacing": 24,
+        "separation": 4,
+        "salt": 165745295,
+        "disabled": false
+      },
+      "minecraft:trail_ruins": {
+        "spacing": 34,
+        "separation": 8,
+        "salt": 83469867,
+        "disabled": false
+      },
+      "minecraft:ancient_cities": {
+        "spacing": 24,
+        "separation": 8,
+        "salt": 20083232,
+        "disabled": false
+      },
+      "explorify:mausoleums": {
+        "spacing": 48,
+        "separation": 16,
+        "salt": 535694654,
+        "disabled": false
+      },
+      "supplementaries:galleons": {
+        "spacing": 31,
+        "separation": 19,
+        "salt": 121047156,
+        "disabled": false
+      },
+      "scguns:cog_chambers": {
+        "spacing": 40,
+        "separation": 31,
+        "salt": 413788846,
+        "disabled": false
+      },
+      "minecraft:igloos": {
+        "spacing": 32,
+        "separation": 8,
+        "salt": 14357618,
+        "disabled": false
+      },
+      "loconautics:rail_grid": {
+        "spacing": 12,
+        "separation": 11,
+        "salt": 161803,
+        "disabled": false
+      },
+      "explorify:farmsteads": {
+        "spacing": 38,
+        "separation": 28,
+        "salt": 70128199,
+        "disabled": false
+      },
+      "minecraft:jungle_temples": {
+        "spacing": 32,
+        "separation": 8,
+        "salt": 14357619,
+        "disabled": false
+      },
+      "explorify:dark_forest_settlements": {
+        "spacing": 32,
+        "separation": 16,
+        "salt": 10128856,
+        "disabled": false
+      }
+    }
   },
   "miscellaneous": {
     "volcanoBiomeUsage": 0.0,
@@ -28,14 +239,14 @@
     },
     "snowLine": {
       "enabled": false,
-      "height": 140,
+      "height": 350,
       "variation": 12
     },
     "settingsVersion": 2,
     "vanillaSprings": true,
     "vanillaLavaLakes": true,
     "vanillaLavaSprings": true,
-    "mountainBiomeUsage": 1.0,
+    "mountainBiomeUsage": 0.9004525,
     "erosionDecorator": true,
     "plainStoneErosion": false,
     "naturalSnowDecorator": true,
@@ -59,7 +270,7 @@
     "islandVerticalScale": 1.0,
     "islandHorizontalScale": 1.0,
     "mountainChance": 0.3,
-    "enableArchipelago": false,
+    "enableArchipelago": true,
     "islandDensity": 0.5,
     "islandSize": 200.0,
     "islandHeight": 0.5
@@ -71,16 +282,20 @@
     "heightOffset": 0.0
   },
   "rivers": {
+    "valleySlope": 55,
+    "valleyFollowsMeanders": true,
+    "gorgeChance": 0.19773756,
     "wetlands": {
       "chance": 0.6,
       "sizeMin": 175,
       "sizeMax": 225
     },
+    "valleyWidth": 1.2013575,
     "mainRivers": {
       "bankWidth": 20,
-      "bedWidth": 8,
-      "fade": 0.75,
-      "bedDepth": 5,
+      "bedWidth": 14,
+      "fade": 0.70022625,
+      "bedDepth": 6,
       "minBankHeight": 2,
       "maxBankHeight": 6
     },
@@ -93,14 +308,14 @@
       "maxBankHeight": 4
     },
     "lakes": {
-      "sizeMin": 75,
-      "sizeMax": 150,
+      "sizeMin": 90,
+      "sizeMax": 300,
       "minBankHeight": 2,
-      "maxBankHeight": 10,
-      "chance": 0.3,
-      "minStartDistance": 0.0,
-      "maxStartDistance": 0.0,
-      "depth": 10
+      "maxBankHeight": 8,
+      "chance": 0.34728506,
+      "minStartDistance": 0.100678734,
+      "maxStartDistance": 0.5,
+      "depth": 12
     },
     "seedOffset": 0,
     "riverCount": 8
@@ -158,13 +373,13 @@
       "horizontalScale": 1.0
     },
     "mountains": {
-      "weight": 2.5,
-      "baseScale": 1.0,
-      "verticalScale": 2.9977376,
-      "horizontalScale": 1.0
+      "weight": 4.0045247,
+      "baseScale": 0.9977375,
+      "verticalScale": 1.3574661,
+      "horizontalScale": 1.199095
     },
     "volcano": {
-      "weight": 5.0,
+      "weight": 4.015837,
       "baseScale": 1.0,
       "verticalScale": 1.0,
       "horizontalScale": 1.0
@@ -189,7 +404,7 @@
     },
     "hills": {
       "weight": 2.0,
-      "baseScale": 1.0,
+      "baseScale": 1.0022625,
       "verticalScale": 1.0,
       "horizontalScale": 1.0
     },
@@ -215,17 +430,19 @@
   },
   "world": {
     "continent": {
-      "continentSkipping": 0.29977375,
+      "continentNoiseLacunarity": 4.3393664,
+      "continentSkipping": 0.5,
+      "continentSizeVariance": 0.1298077,
       "continentType": "MULTI_IMPROVED",
-      "continentScale": 3012,
-      "continentJitter": 0.75
+      "continentScale": 2541,
+      "continentJitter": 0.6872172
     },
     "controlPoints": {
       "shallowOcean": 0.24547511,
-      "beach": 0.327,
+      "beach": 0.37669683,
       "coast": 0.448,
-      "inland": 0.448,
-      "deepOcean": 0.1
+      "inland": 0.51131225,
+      "deepOcean": 0.1504525
     },
     "properties": {
       "generationFixes": true,
@@ -233,7 +450,7 @@
       "altitudeCoolingFollowsHeight": true,
       "seaLevel": 63,
       "spawnType": "CONTINENT_CENTER",
-      "worldHeight": 1024
+      "worldHeight": 896
     }
   },
   "surface": {

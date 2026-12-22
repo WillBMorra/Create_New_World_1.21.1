@@ -1,0 +1,10 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"minecraft:slime_ball"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:lead"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"smallships:acacia_drakkar"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:netherite_hoe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"smallships:cherry_cog"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"smallships:jungle_brigg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"rocketnautics:jetpack","components":{"rocketnautics:jetpack_fuel":{"id":"minecraft:lava","amount":8000}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
